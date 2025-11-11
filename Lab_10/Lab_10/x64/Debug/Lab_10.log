@@ -1,0 +1,9 @@
+﻿  Circle.cpp
+  Lab_10.cpp
+E:\VS\C++\ФФМЕІТ\ООП\Lab_10\Lab_10\Circle.cpp(4,16): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  Rectangle.cpp
+  RightTriangle.cpp
+  Shape.cpp
+  Trapezoid.cpp
+  Generating Code...
+  Lab_10.vcxproj -> E:\VS\C++\ФФМЕІТ\ООП\Lab_10\x64\Debug\Lab_10.exe
